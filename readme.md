@@ -1,7 +1,9 @@
 # 基于SARSA强化学习的二十一点最优策略
 
 > **课程**: 强化学习 (Reinforcement Learning)
+> 
 > **算法**: SARSA (On-Policy Temporal Difference Learning)
+> 
 > **项目目标**: 通过SARSA算法训练最优的二十一点(Blackjack)决策策略
 
 ---
@@ -33,8 +35,8 @@ SARSA的核心优势在于它是一个**在线学习算法**，能够在游戏�
 ├── evaluate.py           # 策略评估与对比
 ├── strategy_table.py     # 训练生成的策略表
 ├── demo.py               # 演示脚本
-├── readme.md             # 原始说明文档
-└── readmenew.md          # 本项目文档 (本文件)
+├── introduction.md       # 游戏规则设定说明文档
+└── readme.md          
 ```
 
 ---
@@ -43,7 +45,7 @@ SARSA的核心优势在于它是一个**在线学习算法**，能够在游戏�
 
 ### 核心算法：SARSA
 
-SARSA (State-Action-Reward-State-Action) 是一种**同策略(On-Policy)**的时序差分(Temporal Difference)学习算法。
+SARSA (State-Action-Reward-State-Action) 是一种同策略的时序差分(Temporal Difference)学习算法。
 
 #### 核心公式
 
@@ -195,17 +197,10 @@ first_action = FIRST_ACT[state]  # "Double", "Surrender", "Continue"
 2. **快速手牌计算**: 纯Python实现hand_value，避免numpy循环
 3. **ε-greedy衰减**: 指数衰减探索率，平衡探索与利用
 
-### 训练时间
-
-| 硬件 | 训练时间 (3M episodes) |
-|------|----------------------|
-| CPU (i5) | ~5-8分钟 |
-| CPU (i7) | ~3-5分钟 |
-| CPU (i9) | ~2-3分钟 |
 
 ---
 
-## 📚 课程知识应用
+## 📚 备注
 
 本项目应用了课程中的以下强化学习知识：
 
@@ -251,22 +246,4 @@ BET_PARAMS = (80, 1.5, 0.15)
 # base_bet=80, scale=1.5, max_frac=0.15
 ```
 
----
 
-## 📝 参考文献
-
-1. Sutton, R. S., & Barto, A. G. (2018). *Reinforcement Learning: An Introduction* (2nd ed.). MIT Press.
-2. Watkins, C. J. C. H. (1989). Learning from Delayed Rewards. PhD Thesis.
-3. Rummery, G. A. (1995). *Problem Solving with Reinforcement Learning*. PhD Thesis.
-
----
-
-## 👨‍💻 作者
-
-本项目为强化学习课程作业，基于SARSA算法实现二十一点最优策略。
-
----
-
-## 📄 License
-
-MIT License
